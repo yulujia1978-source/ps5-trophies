@@ -1,5 +1,7 @@
 # PSN 奖杯 · PS5 Trophies
 
+**简体中文** | [English](README_EN.md)
+
 在折腾版 PS5 上读取本地奖杯，通过手机或电脑浏览器查看。无需登录 PSN，不修改或解锁奖杯。
 
 作者：**snkwz** · 当前版本：**v0.2.3** · GPL-3.0-or-later
